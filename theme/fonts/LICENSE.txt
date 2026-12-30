@@ -1,0 +1,1 @@
+Karla and Oswald are open-source typefaces from Google Fonts, licensed under the SIL Open Font License 1.1 (https://openfontlicense.org). Files here are the @fontsource-variable builds.

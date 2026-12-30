@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{page_title}}</title>
+<meta name="description" content="{{description}}">
+<meta property="og:title" content="{{page_title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:type" content="website">
+<link rel="icon" href="{{root}}assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{root}}assets/style.css">
+</head>
+<body class="{{body_class}}">
+<a class="skip" href="#main">skip to content</a>
+<header class="bar">
+  <a class="bar-name" href="{{root}}index.html">{{name}}</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">menu</button>
+  <nav id="nav" aria-label="pages">
+{{nav}}
+  </nav>
+</header>
+<main id="main">
+{{main}}
+</main>
+<footer>
+  <span>&copy; {{year}} {{name}}</span>
+  <span>{{email_text}}</span>
+</footer>
+<script src="{{root}}assets/script.js"></script>
+</body>
+</html>

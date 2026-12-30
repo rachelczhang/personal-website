@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="placeholder for your photo">
+  <rect width="400" height="400" fill="#eaf2ff"/>
+  <circle cx="200" cy="150" r="60" fill="#c3d9ff"/>
+  <path d="M76 400c0-78 55-136 124-136s124 58 124 136z" fill="#c3d9ff"/>
+  <text text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#2f4f8a">
+    <tspan x="200" y="334">your photo goes here: save it as</tspan>
+    <tspan x="200" y="356">content/images/profile.jpg</tspan>
+  </text>
+</svg>

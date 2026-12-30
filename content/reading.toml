@@ -1,0 +1,48 @@
+# ---------------------------------------------------------------------------
+# one block per book, in the order they should appear.
+# to add a book, copy a block and change the three lines.
+#
+# isbn   the 13-digit number on the back of the book (or on its page at any
+#        bookshop). the cover picture is fetched from Open Library with it.
+# cover  optional: use your own picture instead, e.g. cover = "images/my-book.jpg"
+# ---------------------------------------------------------------------------
+
+[[book]]
+title = "The Worlds I See"
+author = "Dr. Fei-Fei Li"
+isbn = "9781250897930"
+
+[[book]]
+title = "When Breath Becomes Air"
+author = "Paul Kalanithi"
+isbn = "9780812988406"
+
+[[book]]
+title = "Crying in H Mart"
+author = "Michelle Zauner"
+isbn = "9780525657743"
+
+[[book]]
+title = "The Anthropocene Reviewed"
+author = "John Green"
+isbn = "9780525555230"
+
+[[book]]
+title = "Becoming"
+author = "Michelle Obama"
+isbn = "9781524763138"
+
+[[book]]
+title = "Before the Coffee Gets Cold"
+author = "Toshikazu Kawaguchi"
+isbn = "9781335430991"
+
+[[book]]
+title = "Everything Is Tuberculosis"
+author = "John Green"
+isbn = "9780525556572"
+
+[[book]]
+title = "Between Two Kingdoms"
+author = "Suleika Jaouad"
+isbn = "9780399588587"

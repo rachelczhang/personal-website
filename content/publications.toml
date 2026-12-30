@@ -1,0 +1,167 @@
+# ---------------------------------------------------------------------------
+# one block per paper. to add a paper, copy a whole block starting at
+# [[paper]] and change the text inside the quotes. only `title` is required.
+#
+# section  the heading the paper goes under. sections appear in the order they
+#          first show up in this file, and papers in the order you list them.
+#          (delete every `section` line to group by year instead.)
+# note     optional small label next to the venue, e.g. "accepted"
+# also     optional extra line, e.g. workshop presentations
+# links    any labels you like: publication, arxiv, pdf, code, poster, talk, ...
+# bibtex   optional. paste the BibTeX entry between the two ''' lines and a "bib"
+#          button appears that shows it with a copy button.
+# ---------------------------------------------------------------------------
+
+# optional sentence shown above the list (markdown works here)
+intro = ""
+
+# ------------------------------ machine learning ------------------------------
+
+[[paper]]
+section = "Machine Learning"
+title = "Emergent Codon Frame Representations Reveal Mechanisms of Translation in Genomic Foundation Models"
+authors = "Jake Kovalic, Rachel C. Zhang, Siavash Golkar, Shirley Ho"
+venue = "International Conference on Learning Representations (ICLR)"
+year = 2027
+note = "accepted"
+also = "Also presented at the NeurIPS Workshop on XAI4Science (spotlight talk) and the NeurIPS Workshop on Symmetry and Geometry in Neural Representations"
+links = {}
+
+[[paper]]
+section = "Machine Learning"
+title = "A Mechanistic Interpretability Study of an Astronomy Foundation Model"
+authors = "Rachel C. Zhang, Alberto Bietti, Wes Gurnee, Alessandro Favero, Miles Cranmer"
+venue = "Advances in Neural Information Processing Systems (NeurIPS), 39"
+year = 2026
+also = "Also presented at the NeurIPS Workshop on Interpretability for Discovery (spotlight talk)"
+links = { arxiv = "https://arxiv.org/abs/2611.15653" }
+bibtex = '''
+@article{zhang2026mechanistic,
+  title={A Mechanistic Interpretability Study of an Astronomy Foundation Model},
+  author={Zhang, Rachel C and Bietti, Alberto and Gurnee, Wes and Favero, Alessandro and Cranmer, Miles},
+  journal={arXiv preprint arXiv:2611.15653},
+  year={2026}
+}
+'''
+
+[[paper]]
+section = "Machine Learning"
+title = "Predicting Stellar Parameters of Massive Stars from Light Curves with Machine Learning"
+authors = "Rachel C. Zhang, Kaze Wong, Gonzalo Holgado, Matteo Cantiello"
+venue = "The Astrophysical Journal, 995, 136"
+year = 2025
+links = { publication = "https://iopscience.iop.org/article/10.3847/1538-4357/ae1d70" }
+bibtex = '''
+@article{zhang2025predicting,
+  title={Predicting Stellar Parameters of Massive Stars from Light Curves with Machine Learning},
+  author={Zhang, Rachel C and Wong, Kaze WK and Holgado, Gonzalo and Cantiello, Matteo},
+  journal={The Astrophysical Journal},
+  volume={995},
+  number={2},
+  pages={136},
+  year={2025},
+  publisher={The American Astronomical Society}
+}
+'''
+
+# -------------------------------- astrophysics --------------------------------
+
+[[paper]]
+section = "Astrophysics"
+title = "On the Likely Dynamical Origin of GW191109 and Binary Black Hole Mergers with Negative Effective Spin"
+authors = "Rachel C. Zhang, Giacomo Fragione, Chase Kimball, Vicky Kalogera"
+venue = "The Astrophysical Journal, 954, 23"
+year = 2023
+links = { publication = "https://iopscience.iop.org/article/10.3847/1538-4357/ace4c1" }
+bibtex = '''
+@article{zhang2023likely,
+  title={On the Likely Dynamical Origin of GW191109 and Binary Black Hole Mergers with Negative Effective Spin},
+  author={Zhang, Rachel C and Fragione, Giacomo and Kimball, Chase and Kalogera, Vicky},
+  journal={The Astrophysical Journal},
+  volume={954},
+  number={1},
+  pages={23},
+  year={2023},
+  publisher={The American Astronomical Society}
+}
+'''
+
+[[paper]]
+section = "Astrophysics"
+title = "X-ray Reverberation Mapping of Ark 564 using Gaussian Process Regression"
+authors = "Collin Lewin, Erin Kara, Dan Wilkins, Guglielmo Mastroserio, Javier A. García, Rachel C. Zhang, William N. Alston, Riley Connors, Thomas Dauser, Andrew Fabian, Adam Ingram, Jiachen Jiang, Anne Lohfink, Matteo Lucchini, Christopher S. Reynolds, Francesco Tombesi, Michiel van der Klis, Jingyi Wang"
+venue = "The Astrophysical Journal, 939, 109"
+year = 2022
+links = { publication = "https://iopscience.iop.org/article/10.3847/1538-4357/ac978f" }
+bibtex = '''
+@article{lewin2022x,
+  title={X-ray Reverberation Mapping of Ark 564 using Gaussian Process Regression},
+  author={Lewin, Collin and Kara, Erin and Wilkins, Dan and Mastroserio, Guglielmo and Garc{\'\i}a, Javier A and Zhang, Rachel C and Alston, William N and Connors, Riley and Dauser, Thomas and Fabian, Andrew and others},
+  journal={The Astrophysical Journal},
+  volume={939},
+  number={2},
+  pages={109},
+  year={2022},
+  publisher={The American Astronomical Society}
+}
+'''
+
+[[paper]]
+section = "Astrophysics"
+title = "The CHIME Fast Radio Burst Population Does Not Track the Star Formation History of the Universe"
+authors = "Rachel C. Zhang, Bing Zhang"
+venue = "The Astrophysical Journal Letters, 924, L14"
+year = 2022
+links = { publication = "https://iopscience.iop.org/article/10.3847/2041-8213/ac46ad/meta" }
+bibtex = '''
+@article{zhang2022chime,
+  title={The CHIME Fast Radio Burst Population Does Not Track the Star Formation History of the Universe},
+  author={Zhang, Rachel C and Zhang, Bing},
+  journal={The Astrophysical Journal Letters},
+  volume={924},
+  number={1},
+  pages={L14},
+  year={2022},
+  publisher={The American Astronomical Society}
+}
+'''
+
+[[paper]]
+section = "Astrophysics"
+title = "On the energy and redshift distributions of fast radio bursts"
+authors = "Rachel C. Zhang, Bing Zhang, Ye Li, Duncan R. Lorimer"
+venue = "Monthly Notices of the Royal Astronomical Society, 501, 157-167"
+year = 2021
+links = { publication = "https://academic.oup.com/mnras/article/501/1/157/5981630" }
+bibtex = '''
+@article{zhang2021energy,
+  title={On the energy and redshift distributions of fast radio bursts},
+  author={Zhang, Rachel C and Zhang, Bing and Li, Ye and Lorimer, Duncan R},
+  journal={Monthly Notices of the Royal Astronomical Society},
+  volume={501},
+  number={1},
+  pages={157--167},
+  year={2021},
+  publisher={Oxford University Press}
+}
+'''
+
+[[paper]]
+section = "Astrophysics"
+title = "Dynamical instability and its implications for planetary system architecture"
+authors = "Dong-Hong Wu, Rachel C. Zhang, Ji-Lin Zhou, Jason H. Steffen"
+venue = "Monthly Notices of the Royal Astronomical Society, 484, 1538-1548"
+year = 2019
+links = { publication = "https://academic.oup.com/mnras/article/484/2/1538/5288640" }
+bibtex = '''
+@article{wu2019dynamical,
+  title={Dynamical instability and its implications for planetary system architecture},
+  author={Wu, Dong-Hong and Zhang, Rachel C and Zhou, Ji-Lin and Steffen, Jason H},
+  journal={Monthly Notices of the Royal Astronomical Society},
+  volume={484},
+  number={2},
+  pages={1538--1548},
+  year={2019},
+  publisher={Oxford University Press}
+}
+'''

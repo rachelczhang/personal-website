@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------------------
+# site-wide settings: your name, the buttons on the home page, and the menu.
+# lines starting with # are notes and are ignored.
+# ---------------------------------------------------------------------------
+
+name = "Rachel C. Zhang"
+
+# optional grey lines directly under your name on the home page, e.g.
+# tagline = ["first line", "second line"]. leave as [] for none.
+tagline = []
+
+# your email, split in two so the full address never appears in the page's code.
+# visitors see "rcz20 at cam.ac.uk"; clicking the button opens their mail app.
+email_user = "rcz20"
+email_domain = "cam.ac.uk"
+
+# true  -> menu, headings and buttons are shown in lowercase
+# false -> they are shown exactly as you type them
+lowercase = true
+
+# the same choice for your name (top bar, home page and footer)
+lowercase_name = false
+
+# the menu, left to right. the first one is the home page.
+# to add a page: add its name here and create content/<name>.md
+pages = ["home", "cv", "publications", "misc"]
+
+# how your name appears in author lists, so it can be shown in bold on the
+# publications page.
+my_names_in_author_lists = ["Rachel C. Zhang", "Rachel Zhang", "R. C. Zhang", "R. Zhang"]
+
+# buttons at the end of your blurb on the home page, shown in the order of the
+# blocks below. to reorder, move whole blocks; to add one, copy a block.
+# icons available: email, scholar, linkedin, github, link
+# the email block needs no url: it uses email_user and email_domain from above.
+[[links]]
+icon = "email"
+
+[[links]]
+label = "google scholar"
+icon = "scholar"
+url = "https://scholar.google.com/citations?user=WWagpMcAAAAJ&hl=en"
+
+[[links]]
+label = "linkedin"
+icon = "linkedin"
+url = "https://www.linkedin.com/in/rachel-c-zhang-9847bb5b/"

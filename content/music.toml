@@ -1,0 +1,63 @@
+# ---------------------------------------------------------------------------
+# one block per video, in the order they should appear on the music page.
+# to add a video, copy a block and change the three lines.
+#
+# youtube  the video's link (or only its id, the part after "watch?v=")
+# length   optional, shown in the corner of the thumbnail
+# the thumbnail picture is fetched from YouTube automatically.
+# ---------------------------------------------------------------------------
+
+[[video]]
+title = "13 year old and 25 year old Rachel Zhang plays Chopin Scherzo No. 2 in B-Flat Minor"
+youtube = "https://www.youtube.com/watch?v=buIxY2Co4ag"
+length = "21:49"
+
+[[video]]
+title = "10 year old and 25 year old Rachel Zhang plays Chopin Waltz in E Minor, Op. Posth."
+youtube = "https://www.youtube.com/watch?v=3-Cflh2INVs"
+length = "6:25"
+
+[[video]]
+title = "9 year old and 24 year old Rachel Zhang plays Bach Italian Concerto in F Major, BMV 971: 1. Allegro"
+youtube = "https://www.youtube.com/watch?v=2AGnAApTizU"
+length = "7:29"
+
+[[video]]
+title = "Rachel Zhang plays Chopin Scherzo No. 1 in B minor, Op. 20"
+youtube = "https://www.youtube.com/watch?v=-JJW_qw4ccg"
+length = "9:06"
+
+[[video]]
+title = "Rachel Zhang plays Chopin Andante Spianato et. Grand Polonaise Brilliante Op. 22"
+youtube = "https://www.youtube.com/watch?v=4VbnZHoirFs"
+length = "12:41"
+
+[[video]]
+title = "Rachel Zhang plays Mozart Sonata in D Major K. 311"
+youtube = "https://www.youtube.com/watch?v=tcPVWB7K0tE"
+length = "3:09"
+
+[[video]]
+title = "Rachel Zhang plays Prokofiev Scherzo Op. 52 No. 6"
+youtube = "https://www.youtube.com/watch?v=2v1EvglJ05Y"
+length = "3:27"
+
+[[video]]
+title = "Rachel Zhang plays Scriabin Etude Op. 42 No. 5"
+youtube = "https://www.youtube.com/watch?v=A3QTRWsicGw"
+length = "3:12"
+
+[[video]]
+title = "Rachel Zhang plays Liszt Années de pèlerinage II, Supplément, S.162 3. Tarentella"
+youtube = "https://www.youtube.com/watch?v=Hxsh06gOQgA"
+length = "10:09"
+
+[[video]]
+title = "Rachel Zhang plays Faure Impromptu No. 1"
+youtube = "https://www.youtube.com/watch?v=ElfHZzenqpA"
+length = "5:50"
+
+[[video]]
+title = "Rachel Zhang plays Chopin Etude No. 23 in A minor, Winter Wind"
+youtube = "https://www.youtube.com/watch?v=XItdzmtmXyY"
+length = "3:59"
