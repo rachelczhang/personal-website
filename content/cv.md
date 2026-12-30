@@ -66,7 +66,6 @@ Links to each paper and its BibTeX entry are on the [publications](publications.
 ## Awards and Scholarships
 
 - Gates Cambridge Scholarship Recipient :: 2025 – Present
-- NVIDIA Certificate of Competency: Workshop/Fundamentals of Deep Learning :: 2024
 - Illinois Space Grant Consortium Graduate Fellowship :: 2023 – 2024
 - MIT Joel Matthew Orloff Award for Outstanding Service in Physics :: 2021
 - United States Phi Beta Kappa Academic Honor Society Inductee :: 2021
