@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import html
+import json
 import re
 import shutil
 import sys
@@ -380,6 +381,38 @@ def build() -> None:
     )
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
 
+    base_url = site.get("url", "").rstrip("/")
+    photo = find_photo()
+    built: list[str] = []          # pages to list in sitemap.xml
+
+    def head_extra(out_path: str, is_home: bool) -> str:
+        """Extra lines for the page head that help search engines identify the site."""
+        lines = []
+        if base_url and out_path != "404.html":
+            address = base_url + "/" + ("" if out_path == "index.html" else out_path)
+            lines.append(f'<link rel="canonical" href="{esc(address)}">')
+            lines.append(f'<meta property="og:url" content="{esc(address)}">')
+            if photo:
+                lines.append(f'<meta property="og:image" content="{esc(base_url)}/images/{esc(photo.name)}">')
+        if out_path == "404.html":
+            lines.append('<meta name="robots" content="noindex">')
+        if is_home and site.get("google_site_verification", "").strip():
+            lines.append('<meta name="google-site-verification" '
+                         f'content="{esc(site["google_site_verification"].strip())}">')
+        if is_home and base_url:
+            person = {
+                "@context": "https://schema.org",
+                "@type": "Person",
+                "name": site["name"],
+                "url": base_url + "/",
+                "sameAs": [link["url"] for link in site.get("links", []) if link.get("url", "").strip()],
+            }
+            if photo:
+                person["image"] = f"{base_url}/images/{photo.name}"
+            lines.append('<script type="application/ld+json">'
+                         + json.dumps(person, ensure_ascii=False).replace("</", "<\\/") + "</script>")
+        return "".join(line + "\n" for line in lines)
+
     def write(out_path: str, main: str, *, title: str, current: str | None, root: str = "",
               description: str = "", is_home: bool = False) -> None:
         here = ' aria-current="page"'
@@ -391,6 +424,7 @@ def build() -> None:
             "page_title": esc(site["name"] if is_home else f"{title} | {site['name']}"),
             "description": esc(description or default_description),
             "root": root,
+            "head_extra": head_extra(out_path, is_home),
             "body_class": " ".join(c for c in ("lc" if lowercase else "",
                                                "lc-name" if site.get("lowercase_name", lowercase) else "",
                                                "home" if is_home else "") if c),
@@ -406,6 +440,8 @@ def build() -> None:
         target = OUT / out_path
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(page, encoding="utf-8")
+        if out_path != "404.html":
+            built.append(out_path)
 
     posts = load_posts() if "writing" in pages else []
 
@@ -458,6 +494,20 @@ def build() -> None:
           '<article class="page">\n<h1>page not found</h1>\n<div class="prose">'
           '<p>There is nothing at this address. <a href="/">Back to the home page.</a></p></div>\n</article>',
           title="page not found", current=None, root="/")
+
+    if base_url:
+        today = dt.date.today().isoformat()
+        entries = "".join(
+            f"  <url><loc>{esc(base_url)}/{'' if path == 'index.html' else esc(path)}</loc>"
+            f"<lastmod>{today}</lastmod></url>\n" for path in built
+        )
+        (OUT / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries + "</urlset>\n",
+            encoding="utf-8",
+        )
+        (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {base_url}/sitemap.xml\n",
+                                        encoding="utf-8")
 
     report(site, len(posts))
 

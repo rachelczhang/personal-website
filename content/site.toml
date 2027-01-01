@@ -5,6 +5,13 @@
 
 name = "Rachel C. Zhang"
 
+# the site's address, used to tell search engines where each page lives
+url = "https://rachelczhang.com"
+
+# optional: the code from Google Search Console's "HTML tag" verification
+# (only the long code inside content="..."), to prove the site is yours
+google_site_verification = ""
+
 # optional grey lines directly under your name on the home page, e.g.
 # tagline = ["first line", "second line"]. leave as [] for none.
 tagline = []
